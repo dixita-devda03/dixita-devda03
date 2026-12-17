@@ -8,7 +8,7 @@
 - 🔭 I'm currently diving deep into **Full Stack Web Development**
 - 🌱 Constantly learning and building with **MERN Stack (MongoDB, Express, React, Node.js)**
 - 💡 I love solving real-world problems and bringing them to life through code
-- 📫 Reach me at: **devdadishu77@gmail.com**
+- 📫 Reach me at: **devdadishu33@gmail.com**
 - 🌐 Portfolio (Coming Soon...)
 
 ---
@@ -32,11 +32,11 @@
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dixita7733&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dixita-devda03&show_icons=true&theme=radical" alt="GitHub Stats" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dixita7733&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dixita-devda03&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 
@@ -51,7 +51,7 @@
   <a href="https://instagram.com/code_with_dishu" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="30" alt="Instagram" />
   </a>
-  <a href="https://github.com/dixita7733" target="_blank">
+  <a href="https://github.com/dixita-devda03" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub" />
   </a>
 </p>
