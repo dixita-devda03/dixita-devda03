@@ -45,7 +45,7 @@
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/dixita-rajput" target="_blank">
+  <a href="https://www.linkedin.com/in/dixita-rajput-246092257" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/code_with_dishu" target="_blank">
